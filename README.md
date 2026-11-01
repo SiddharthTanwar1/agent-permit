@@ -1,4 +1,11 @@
+![Agent Permit — Narrow permissions. Explicit policies. Deterministic decisions.](docs/assets/banner.svg)
+
 # Agent Permit
+
+A compact authorization boundary for AI tools, with explicit policies and a default-deny execution path.
+
+[Quick start](#quick-start) · [Policy contract](#policy-contract) · [Threat model](docs/THREAT_MODEL.md) · [Deployment](docs/DEPLOYMENT.md) · [Contributing](CONTRIBUTING.md)
+
 
 **Give AI agents narrow permissions. Enforce them before tools run.**
 
